@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nyx-transfer.github.io/sitemap.xml
+Sitemap: https://nyx-transfer.com/sitemap.xml
